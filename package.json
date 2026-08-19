@@ -1,0 +1,37 @@
+{
+  "name": "parabank-cypress-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Senior-level Cypress + JavaScript + Page Object Model framework for ParaBank",
+  "scripts": {
+    "test": "cypress run",
+    "test:open": "cypress open",
+    "test:chrome": "cypress run --browser chrome",
+    "test:firefox": "cypress run --browser firefox",
+    "test:edge": "cypress run --browser edge",
+    "test:smoke": "cypress run --env tags=@smoke",
+    "test:regression": "cypress run --env tags=@regression",
+    "test:headed": "cypress run --headed",
+    "test:debug": "cypress run --headed --no-exit --browser chrome",
+    "test:ui": "cypress run --spec 'cypress/e2e/ui/**/*.cy.js'",
+    "test:api": "cypress run --spec 'cypress/e2e/api/**/*.cy.js'",
+    "test:e2e": "cypress run --spec 'cypress/e2e/e2e/**/*.cy.js'",
+    "report": "cypress run --reporter mochawesome",
+    "report:open": "open cypress/reports/index.html || xdg-open cypress/reports/index.html",
+    "lint": "eslint cypress/**/*.js",
+    "lint:fix": "eslint cypress/**/*.js --fix"
+  },
+  "keywords": [
+    "cypress",
+    "e2e",
+    "testing",
+    "automation",
+    "page-object-model"
+  ],
+  "devDependencies": {
+    "cypress": "^15.21.0",
+    "cypress-mochawesome-reporter": "^5.0.0",
+    "eslint": "^10.8.1",
+    "eslint-plugin-cypress": "^7.0.0"
+  }
+}
